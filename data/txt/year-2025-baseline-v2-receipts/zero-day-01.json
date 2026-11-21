@@ -6,7 +6,7 @@
     "wikidata_id": "Q120142655",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Zero_Day_(American_TV_series)"
   },
-  "coverage_sha256": "8460b828318ac4fd37061592100e0e32a985d2ec331a8271235d67f955abb162",
+  "coverage_sha256": "22261d6b29b67993ccc3a1e5f96972bd06845727251856db6be866eaf1f7f26d",
   "generated_at": "2026-08-30T06:57:06.587876+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -98,7 +98,7 @@
     "docs/itemized/figures/zero-day-01-data-lt-1080p.webp": "e1da642c3d512bac75026038a095360361cfa172bda1aeaa60c6d5dc35510791",
     "docs/itemized/figures/zero-day-01-downloads-by-day-day.svg": "aac99a01e0767240ef5422274eba99d28380e917dc8db72f2cb3916f6ae6d51c",
     "docs/itemized/figures/zero-day-01-downloads-by-week-zero-day-01-week.svg": "a2a9acde82e1f1ea0e517230294682b9d01bbc744f3d6600d857b1cfebf00f65",
-    "docs/itemized/zero-day-01-sample-cache-audit.md": "4f513f30636f06d985373fe50c3dd562f464260589c470567390ce0ed6d4295a",
+    "docs/itemized/zero-day-01-sample-cache-audit.md": "c1e82dfd1eb1e2ce11e51ca0f76d6199073cd3f25f2916e4efe5c0a9ddde11dc",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

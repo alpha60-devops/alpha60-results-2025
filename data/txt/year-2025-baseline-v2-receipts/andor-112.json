@@ -6,7 +6,7 @@
     "wikidata_id": "Q60462338",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Andor"
   },
-  "coverage_sha256": "adc016116a36fba71e16c189c07ac3da08a982ea7a49967ffe0c16e4632cff02",
+  "coverage_sha256": "4912d7c9934bd166b27015ef40f0a1b3fa81644960f4c189b197fa25126967ea",
   "generated_at": "2026-09-10T15:26:46.433306+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "andor-112",
   "published_files": {
     "data/csv/bytes/andor-112-cumulative-detail.2025-btiha-itemized-by-bytes.csv": "2cc3ab406d6cc3267dac5de4ac4c214915f3cc3d4a12f5549a2a558a448a0492",
-    "docs/itemized/andor-112-sample-cache-audit.md": "60d363cc67146c7bb5918226a03db7abcc93e7eb2940d9c7e41b1e3208435e8f",
+    "docs/itemized/andor-112-sample-cache-audit.md": "d40fbe8c495ae69511d579231ba0dc28e7b5f98641216b22d7f38ce72b26fc8a",
     "docs/itemized/figures/andor-112-carto-4k.webp": "e937080426d409910064d8c9dfe16345a9db04a789f4695f9e6b2febb5f18266",
     "docs/itemized/figures/andor-112-carto.png": "02234154c87763951d7c24317a3b45e7d524393d4baf14121ed92f9b48da0c4b",
     "docs/itemized/figures/andor-112-cumulative-detail-btiha-itemized-by-bytes.svg": "58b630578e1ead1045edb470c85cacb40f3b7011044ae3000fb411ca5acb7ffc",
