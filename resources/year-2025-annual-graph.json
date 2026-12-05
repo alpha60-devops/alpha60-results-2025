@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2025,
-  "source_revision": "982a29ce8548151030108897ffe0609b6d52c3ce",
-  "input_sha256": "3d5006b65f4d5d9a919c4d2c1a69b3399c5a95cd2204afa78eff86c4eaf336c6",
+  "source_revision": "7fab49592c5dc21fd27aa9d4d9fb7e4105233e31",
+  "input_sha256": "8a0ddce44b3dbac43b9f00e5050ccb0155a721ef300ef7afe4ffbe591a711781",
   "generator_sha256": {
-    "annual_results_graph.py": "7d6ba950c801dccbcc96ab5ba681dd8ad3ec3e7fcca941b121e84081f91bd3ec",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -41,7 +41,7 @@
       80000000
     ]
   },
-  "observations": 1348,
+  "observations": 1694,
   "coverage": {
     "alien-earth-101": {
       "audit": "docs/itemized/alien-earth-101-sample-cache-audit.html",
@@ -637,6 +637,218 @@
       "weeks": 15,
       "first_week": 8,
       "last_week": 22
+    },
+    "acolyte-107": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/acolyte-107-sample-cache-audit.html",
+      "title": "The Acolyte (acolyte-107)",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "agatha-all-along-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/agatha-all-along-101-sample-cache-audit.html",
+      "title": "Agatha All Along (agatha-all-along-101)",
+      "weeks": 11,
+      "first_week": 1,
+      "last_week": 11
+    },
+    "agatha-all-along-107": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/agatha-all-along-107-sample-cache-audit.html",
+      "title": "Agatha All Along (agatha-all-along-107)",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "anora": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/anora-sample-cache-audit.html",
+      "title": "Anora",
+      "weeks": 24,
+      "first_week": 1,
+      "last_week": 24
+    },
+    "apprentice-2024": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/apprentice-2024-sample-cache-audit.html",
+      "title": "The Apprentice",
+      "weeks": 15,
+      "first_week": 1,
+      "last_week": 15
+    },
+    "arcane-02.1": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/arcane-02.1-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.1)",
+      "weeks": 18,
+      "first_week": 1,
+      "last_week": 18
+    },
+    "arcane-02.2": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/arcane-02.2-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.2)",
+      "weeks": 19,
+      "first_week": 1,
+      "last_week": 19
+    },
+    "arcane-02.3": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/arcane-02.3-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.3)",
+      "weeks": 20,
+      "first_week": 1,
+      "last_week": 20
+    },
+    "bad-monkey-109": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/bad-monkey-109-sample-cache-audit.html",
+      "title": "Bad Monkey 109",
+      "weeks": 2,
+      "first_week": 1,
+      "last_week": 2
+    },
+    "blink-twice": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/blink-twice-sample-cache-audit.html",
+      "title": "Blink Twice",
+      "weeks": 2,
+      "first_week": 1,
+      "last_week": 2
+    },
+    "diplomat-02": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/diplomat-02-sample-cache-audit.html",
+      "title": "The Diplomat",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "emilia-perez": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/emilia-perez-sample-cache-audit.html",
+      "title": "Emilia Perez",
+      "weeks": 19,
+      "first_week": 1,
+      "last_week": 19
+    },
+    "house-of-the-dragon-207": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/house-of-the-dragon-207-sample-cache-audit.html",
+      "title": "House of the Dragon (house-of-the-dragon-207)",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "inside-out-2": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/inside-out-2-sample-cache-audit.html",
+      "title": "Inside Out 2",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "interior-chinatown-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/interior-chinatown-01-sample-cache-audit.html",
+      "title": "Interior Chinatown",
+      "weeks": 19,
+      "first_week": 2,
+      "last_week": 20
+    },
+    "laid-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/laid-01-sample-cache-audit.html",
+      "title": "Laid",
+      "weeks": 14,
+      "first_week": 1,
+      "last_week": 14
+    },
+    "madness-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/madness-01-sample-cache-audit.html",
+      "title": "The Madness",
+      "weeks": 10,
+      "first_week": 1,
+      "last_week": 10
+    },
+    "only-murders-in-the-building-401": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/only-murders-in-the-building-401-sample-cache-audit.html",
+      "title": "Only Murders In the Building (only-murders-in-the-building-401)",
+      "weeks": 7,
+      "first_week": 2,
+      "last_week": 8
+    },
+    "only-murders-in-the-building-409": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/only-murders-in-the-building-409-sample-cache-audit.html",
+      "title": "Only Murders In the Building (only-murders-in-the-building-409)",
+      "weeks": 5,
+      "first_week": 1,
+      "last_week": 5
+    },
+    "penguin-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/penguin-101-sample-cache-audit.html",
+      "title": "The Penguin (penguin-101)",
+      "weeks": 11,
+      "first_week": 1,
+      "last_week": 11
+    },
+    "penguin-107": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/penguin-107-sample-cache-audit.html",
+      "title": "The Penguin (penguin-107)",
+      "weeks": 17,
+      "first_week": 1,
+      "last_week": 17
+    },
+    "rings-of-power-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/rings-of-power-201-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-201)",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "rings-of-power-207": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/rings-of-power-207-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-207)",
+      "weeks": 12,
+      "first_week": 1,
+      "last_week": 12
+    },
+    "silo-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/silo-201-sample-cache-audit.html",
+      "title": "Silo",
+      "weeks": 19,
+      "first_week": 1,
+      "last_week": 19
+    },
+    "special-ops-lioness-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/special-ops-lioness-201-sample-cache-audit.html",
+      "title": "Special Ops Lioness",
+      "weeks": 2,
+      "first_week": 1,
+      "last_week": 2
+    },
+    "squid-game-02": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/squid-game-02-sample-cache-audit.html",
+      "title": "Squid Game",
+      "weeks": 25,
+      "first_week": 1,
+      "last_week": 25
+    },
+    "what-if-2021-03": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/what-if-2021-03-sample-cache-audit.html",
+      "title": "What if?",
+      "weeks": 24,
+      "first_week": 1,
+      "last_week": 24
+    },
+    "wild-robot": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2024/docs/itemized/wild-robot-sample-cache-audit.html",
+      "title": "Wild Robot",
+      "weeks": 16,
+      "first_week": 1,
+      "last_week": 16
+    }
+  },
+  "sources": {
+    "2025": {
+      "revision": "7fab49592c5dc21fd27aa9d4d9fb7e4105233e31",
+      "input_sha256": "3d5006b65f4d5d9a919c4d2c1a69b3399c5a95cd2204afa78eff86c4eaf336c6",
+      "series": 85,
+      "observations": 1348
+    },
+    "2024": {
+      "revision": "650dfc518492cdab519a8344cc05849b24842c57",
+      "input_sha256": "86328f870959d3fdb2b0b68e7ef174a140644022fcfd9b5c39f8d19ae079b220",
+      "snapshot": "resources/year-2025-annual-graph-from-2024.json",
+      "snapshot_sha256": "67a67d813c190d3ddde66caf9c9d7ac0d0137c1196bddc227a1a6749d83cf21a",
+      "series": 28,
+      "observations": 346
     }
   }
 }
