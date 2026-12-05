@@ -26,6 +26,10 @@ project.
 
 {% include year-2025-annual-graph.html %}
 
+Choose a title in the orbit to pin its final week and downloader count.
+Use Tab to move between titles, Enter or Space to choose one, and Escape to
+clear the selection.
+
 - 85 Media Objects
   - [alien-earth-101](docs/itemized/alien-earth-101-sample-cache-audit.md)
   - [alien-earth-106](docs/itemized/alien-earth-106-sample-cache-audit.md)
