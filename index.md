@@ -24,6 +24,8 @@ project.
 
 ## 2025 Results
 
+{% include year-2025-annual-graph.html %}
+
 - 85 Media Objects
   - [alien-earth-101](docs/itemized/alien-earth-101-sample-cache-audit.md)
   - [alien-earth-106](docs/itemized/alien-earth-106-sample-cache-audit.md)
